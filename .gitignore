@@ -1,0 +1,4 @@
+.workbuddy/
+.playwright-cli/
+*.log
+.DS_Store
